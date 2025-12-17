@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TyempoPH</title>
+  <link rel="stylesheet" href="indexstyle.css">
+</head>
+<body>
+  <div class="maincontainer">
+    <h1 class="title">TyempoPH</h1>
+    <div class="searchcontainer">
+      <input id="locationInput" type="text" class="search-input" placeholder="Enter location here..." />
+      <button type="button" class="getweather-btn" onclick="fetchCoordinates()">Get Weather</button>
+    </div>
+    <div id="error-message" class="error-message"></div> <!-- Updated ID here -->
+  </div>
+
+  <script src="location.js"></script>
+</body>
+</html>

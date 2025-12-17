@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="about.html" id="aboutLink">About</a>
+
+    <div id="weatherContainer">
+        <a href="index.html">
+            <img src="assets/logo.png" alt="Weather Logo" id="logo">
+        </a>
+
+        <h2>Weather Information</h2>
+        <div>
+            <input type="text" id="locationInput" placeholder="Enter location here..." />
+            <button onclick="fetchCoordinates()">Get Weather</button>
+        </div>
+        <div id="error-message"></div>
+
+        <div id="location"></div>
+        <div id="currentTime"></div>
+        <div id="currentTemperature"></div>
+        <div id="hourlyForecast" class="forecast-container"></div>
+        <div id="chanceOfRain"></div>
+        <div id="dailyTemperature" class="forecast-container"></div>
+        <div id="significantTemp"></div>
+    </div>
+    <script src="location.js"></script>
+    <script src="weatherdata.js"></script>
+</body>
+</html>
